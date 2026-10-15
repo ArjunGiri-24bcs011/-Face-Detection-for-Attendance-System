@@ -1,4 +1,5 @@
-opencv-python
+streamlit
+opencv-python-headless
 face-recognition
 numpy
 pandas
